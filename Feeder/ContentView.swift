@@ -20,8 +20,12 @@ struct ContentView: View {
             
             Spacer()
             
+            Image("milk")
+                .resizable()
+                .aspectRatio(contentMode: .fill)
+                .ignoresSafeArea()
         }
-        .padding()
+        .padding(.top, 35)
     }
 }
 
