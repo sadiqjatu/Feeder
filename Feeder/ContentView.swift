@@ -20,8 +20,13 @@ struct ContentView: View {
             
             Spacer()
             
+            Image("cow")
+                .resizable()
+                .ignoresSafeArea()
+                .aspectRatio(contentMode: .fill)
+                
         }
-        .padding()
+        .padding(.top, 30)
     }
 }
 
